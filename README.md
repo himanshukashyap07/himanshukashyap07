@@ -1,46 +1,93 @@
-## Hi there! 👋
+<h1 align="center">✨ Hi, I'm <strong>Himanshu Kashyap</strong> ✨</h1>
 
-I'm **Himanshu Kashyap**, a passionate developer with a knack for creating innovative solutions. I love diving into new technologies and building projects that make a difference.
+<p align="center">
+  🚀 Full-Stack Developer | App Developer | AI & ML Student (B.Tech CSE – AI/ML)<br>
+  ✨ Building modern, fast, and scalable applications for the new generation
+</p>
 
-## About Me
+---
 
-I am a developer with a growing portfolio of projects on GitHub. Currently, I'm exploring full-stack development and honing my skills in modern web technologies. I am open to opportunities and collaborations. Feel free to reach out!
+## ⚡ Tech Stack  
+<p class=>
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/> &nbsp;
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/> &nbsp;
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/> &nbsp;
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/> &nbsp;
 
-## Skills & Technologies
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/> &nbsp;
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/> &nbsp;
+  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white"/> &nbsp;
+  <img src="https://img.shields.io/badge/Zustand-000000?style=for-the-badge&logo=zustand&logoColor=white"/> &nbsp;
 
-html,css,nodejs,express,react,docker,graphql,postgres,mongodb,aws,git,github,vue,flutter,redux,angular,appwrite,bootstrap,c,cpp,dart,electron,firebase,gitlab,githubactions,java,md,vercel,tailwind,supabase,materialui,mysql,nextjs,postman,prisma,npm,pnpm,bun,redis
+  <img src="https://img.shields.io/badge/Node.js-3C873A?style=for-the-badge&logo=node.js&logoColor=white"/> &nbsp;
+  <img src="https://img.shields.io/badge/Express.js-F0DB4F?style=for-the-badge&logo=express&logoColor=black"/> &nbsp;
+  <img src="https://img.shields.io/badge/WebSockets-000000?style=for-the-badge&logo=socketdotio&logoColor=white"/> &nbsp;
 
-## Top Projects
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/> &nbsp;
+  <img src="https://img.shields.io/badge/MySQL-42759C?style=for-the-badge&logo=mysql&logoColor=white"/> &nbsp;
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/> &nbsp;
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/> &nbsp;
 
-- [**Beketiko**](https://github.com/himanshukashyap07/beketiko): A fullstack chat app. **⭐️ 0** | Primary Language: TypeScript
-- [**YouTube Backend**](https://github.com/himanshukashyap07/youtube-backend): Backend for a YouTube-like application. **⭐️ 0** | Primary Language: JavaScript
-- [**Online Course**](https://github.com/himanshukashyap07/online-course): A fullstack hackproof application. **⭐️ 0** | Primary Language: TypeScript
-- [**Chat Backend**](https://github.com/himanshukashyap07/chatbackend): A complete Socket.IO backend. **⭐️ 0** | Primary Language: JavaScript
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/> &nbsp;
+  <img src="https://img.shields.io/badge/Drizzle-EC4899?style=for-the-badge&logo=drizzle&logoColor=white"/> &nbsp;
 
-## GitHub Stats
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/> &nbsp;
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/> &nbsp;
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/> &nbsp;
 
-📊 **Public Repositories:** 16  
-👥 **Followers:** 0  
-➡️ **Following:** 3  
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/> &nbsp;
+  <img src="https://img.shields.io/badge/Postman-E95724?style=for-the-badge&logo=postman&logoColor=white"/> &nbsp;
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=himanshukashyap07&show_icons=true&theme=radical)
+  <img src="https://img.shields.io/badge/React Native-61DAFB?style=for-the-badge&logo=react&logoColor=black"/> &nbsp;
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/> &nbsp;
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/> &nbsp;
 
-## Recent Activity
+</p>
 
-- Pushed to [**Beketiko**](https://github.com/himanshukashyap07/beketiko) on Dec 10, 2025
-- Pushed to [**Chat Backend**](https://github.com/himanshukashyap07/chatbackend) on Dec 9, 2025
-- Created a new branch in [**himanshukashyap07**](https://github.com/himanshukashyap07/himanshukashyap07) on Dec 12, 2025
-- Updated [**YouTube Backend**](https://github.com/himanshukashyap07/youtube-backend) on Dec 9, 2025
-- Updated [**Full Stack Todo**](https://github.com/himanshukashyap07/full-stack-todo) on Dec 8, 2025
+---
 
-## Connect with Me
+## 🎓 Education
 
-- Name: Himanshu Kashyap
-- Email: HimKashyap07@gmail.com
-- Contact no.: 8076067865
+- 🎓 **B.Tech (CS – AI & ML)** — AKTU University (2023–2027)  
+- 🏫 **12th** — UP Board (2021–2022)  
+- 🏫 **10th** — UP Board (2019–2020)
 
-## Certifications
+---
 
-- [Ethical Hacking] - Nptel Course, Oct2024
-- [C-Programing and Assembly language] - Nptel Course, Oct2024
-- [Tata Cyber Security Analyst Job Simulation] -Forage, Dec2024 
+## 🏅 Certifications
+
+- 🛡️ **Ethical Hacking** — NPTEL (Aug 2024 – Oct 2024)  
+- 💻 **C Programming & Assembly Language** — NPTEL (Aug 2024 – Sept 2024)  
+- 🔐 **Cybersecurity Analyst Job Simulation** — Tata Forage (Dec 2024)
+
+---
+
+## 💼 Experience
+
+- 👨‍🏫 **Math Teacher** – 1 year experience in a private school  
+- 🧑‍💻 **Freelance Developer**  
+  - 📺 Content Creator Website  
+  - 🛍️ Online Shopping Store  
+  - 🔧 Full Backend Systems  
+  - 💬 Real-time chat apps  
+  - 🌐 Full-stack applications  
+
+---
+
+## 🚀 Projects
+
+- 🌐 **Content Creator Platform** – https://makeditmedia.com  
+- 👤 **Portfolio Website** – https://himanshu-kashyap-portfolio.vercel.app  
+- 📦 **More Projects** – https://github.com/himanshukashyap07  
+
+---
+
+## 📞 Contact Me
+
+- 📧 **Email:** HimKashyap07@gmail.com  
+- 📱 **Phone:** +91 8076067865  
+- 📍 **Location:** North-East Delhi, India  
+
+---
+
+## ⭐ If you like my work, feel free to ⭐ star my repositories!
